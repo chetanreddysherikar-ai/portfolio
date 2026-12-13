@@ -1,0 +1,22 @@
+# Chetan Reddy Sherikar
+
+> Freelancer web developer, fullstack developer and AI/ML developer. I build fast websites, fullstack web applications and AI-powered tools for businesses and individuals. 20+ projects delivered for 15+ clients.
+
+## Pages
+
+- [Home / Portfolio](https://chetanreddysherikar-ai.github.io/portfolio/): Services, skills, selected work, process and contact.
+
+## Services
+
+- Dynamic Website
+- Fullstack Website (Node / PHP)
+- Static Website for Company
+- Professional Portfolio
+- AI / ML Projects (Python)
+
+## Contact
+
+- Email: chatanreddysherikar@gmail.com
+- Phone / WhatsApp: +91 7975474588
+- GitHub: https://github.com/chetanreddysherikar-ai
+- LinkedIn: https://www.linkedin.com/in/chetan-reddy-16752640b/
