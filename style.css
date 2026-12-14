@@ -433,44 +433,6 @@ html:not([data-theme]) .theme-toggle .icon-moon { display: none; }
   margin-top: 2.25rem;
 }
 
-.hero-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  margin: 4rem auto 0;
-  max-width: 640px;
-  padding: 2rem 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-}
-
-.stat {
-  text-align: center;
-}
-
-.stat-num {
-  display: block;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  color: var(--accent-ink);
-  line-height: 1;
-}
-
-.stat-num sup {
-  font-size: 0.5em;
-}
-
-.stat-label {
-  display: block;
-  margin-top: 0.5rem;
-  font-size: 0.82rem;
-  color: var(--text-mute);
-  font-weight: 500;
-}
-
 /* Sections */
 .section {
   padding: 5.5rem 0;
@@ -1186,22 +1148,6 @@ html:not([data-theme]) .theme-toggle .icon-moon { display: none; }
     text-align: center;
     padding: 0.85rem 1.5rem;
     font-size: 1rem;
-  }
-
-  .hero-stats {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.5rem;
-    padding: 1.5rem 1rem;
-    max-width: 100%;
-  }
-
-  .stat-num {
-    font-size: clamp(1.5rem, 5vw, 2rem);
-  }
-
-  .stat-label {
-    font-size: 0.72rem;
-    line-height: 1.3;
   }
 
   .section {
