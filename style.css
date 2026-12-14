@@ -87,6 +87,7 @@ html[data-theme="light"] {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  overflow-x: hidden;
 }
 
 body {
@@ -325,25 +326,12 @@ html:not([data-theme]) .theme-toggle .icon-moon {
   margin-top: 2rem;
 }
 
-.about-photo {
-  position: relative;
-  border-radius: 24px;
-  overflow: hidden;
-  border: 1px solid var(--border-strong);
-  box-shadow: var(--shadow);
-}
-
-.about-photo img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 1rem;
-  margin-top: 4rem;
+  margin: 4rem auto 0;
+  max-width: 420px;
   padding: 2.2rem 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -623,6 +611,11 @@ html:not([data-theme]) .theme-toggle .icon-moon {
   flex-wrap: wrap;
 }
 
+.cta-actions .btn {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 .whatsapp-cta {
   margin-top: 2.5rem;
   padding-top: 2.2rem;
@@ -763,14 +756,68 @@ html:not([data-theme]) .theme-toggle .icon-moon {
   text-align: center;
 }
 
+/* Floating contact buttons */
+.float-actions {
+  position: fixed;
+  right: 18px;
+  bottom: max(18px, env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1080;
+}
+
+.float-btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.float-btn:hover,
+.float-btn:focus {
+  transform: translateY(-2px);
+}
+
+.float-btn svg {
+  width: 26px;
+  height: 26px;
+}
+
+.float-whatsapp {
+  background: #25d366;
+}
+
+.float-whatsapp:hover,
+.float-whatsapp:focus {
+  background: #1fb855;
+}
+
+.float-whatsapp svg {
+  fill: #ffffff;
+}
+
+.float-call {
+  background: var(--accent);
+}
+
+.float-call:hover,
+.float-call:focus {
+  background: var(--accent-hover);
+}
+
+.float-call svg {
+  fill: #0a0a0a;
+}
+
 /* Responsive */
 @media (max-width: 991.98px) {
   .hero {
     padding-top: 3rem;
-  }
-
-  .hero-photo {
-    max-width: 460px;
   }
 }
 
@@ -780,9 +827,18 @@ html:not([data-theme]) .theme-toggle .icon-moon {
   }
 
   .hero-stats {
-    grid-template-columns: repeat(2, 1fr);
     gap: 1.8rem 1rem;
     padding: 1.8rem 1rem;
+  }
+
+  .float-actions {
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .float-btn {
+    width: 50px;
+    height: 50px;
   }
 
   .section {
