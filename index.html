@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chetan Reddy Sherikar — Freelancer Web Developer</title>
-  <meta name="description" content="Freelance web developer building fast websites, fullstack apps and AI/ML tools. 40+ Python/Django projects, 15+ AI/GenAI models, 10+ PHP builds. Hire Chetan Reddy Sherikar today.">
+  <meta name="description" content="Freelance web developer building fast websites, fullstack apps and AI/ML tools. 20+ projects delivered. Hire Chetan Reddy Sherikar today.">
   <meta name="keywords" content="Chetan Reddy Sherikar, freelance web developer, fullstack developer, AI ML developer, portfolio website, static website, dynamic website, hire web developer India">
   <meta name="author" content="Chetan Reddy Sherikar">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://chetanreddysherikar-ai.github.io/portfolio/">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafaf8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3EEE3">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <meta property="og:type" content="website">
@@ -78,33 +78,45 @@
       var t = null;
       try { t = localStorage.getItem("portfolio-theme"); } catch (e) {}
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.classList.add("js");
     })();
   </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-lg fixed-top site-header">
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header" id="siteHeader">
     <div class="container">
-      <a class="navbar-brand" href="#home">Chetan<span class="badge-freelancer">Freelancer</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
-        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
-          <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
-          <li class="nav-item ms-lg-2 d-flex align-items-center">
-            <button class="theme-toggle me-2" id="themeToggle" type="button" aria-label="Toggle color theme">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <a class="navbar-brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">CR</span>
+          <span class="brand-text">Chetan Reddy Sherikar</span>
+        </a>
+
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-lg-auto">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="#contact" class="btn-cta">Hire Me <i class="bi bi-arrow-right"></i></a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
               <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
                 <circle cx="12" cy="12" r="4"></circle>
                 <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
@@ -113,411 +125,748 @@
                 <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
               </svg>
             </button>
-            <a class="btn btn-accent btn-sm" href="#contact">Hire me</a>
-          </li>
-        </ul>
-      </div>
+          </div>
+        </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <header class="hero" id="home">
+  <!-- ===== Hero ===== -->
+  <section id="home" class="hero">
+    <div class="grid-overlay" aria-hidden="true"></div>
+    <div class="hero-ambient" aria-hidden="true"></div>
+
     <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-9">
-          <h1 class="hero-name reveal reveal-delay-1">Chetan Reddy<br>Sherikar</h1>
-          <p class="hero-role reveal reveal-delay-2">Web Developer <span>&middot;</span> Fullstack <span>&middot;</span> AI / ML</p>
-          <p class="hero-text reveal reveal-delay-3">
+      <div class="hero-grid">
+
+        <!-- Left column: Editorial identity, value prop, CTAs, proof -->
+        <div class="hero-content">
+          <div class="hero-status-row">
+            <span class="hero-badge"><span class="hero-dot" aria-hidden="true"></span> Available for freelance work</span>
+            <span class="hero-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="text-gradient">Fast Websites</span><br>
+            &amp; Full-Stack Software<br>
+            That Ship.
+          </h1>
+
+          <ul class="hero-roles" aria-label="Primary roles">
+            <li class="hero-role-pill">Web Developer</li>
+            <li class="hero-role-pill">Full-Stack Developer</li>
+            <li class="hero-role-pill">AI / ML Developer</li>
+          </ul>
+
+          <p class="hero-subtitle">
             I build fast, modern websites, fullstack applications and AI-powered
             tools for businesses and individuals. Clean code, clear communication
             and delivery on time.
           </p>
-          <div class="hero-cta reveal reveal-delay-4">
-            <a href="#contact" class="btn btn-accent">Work with me</a>
-            <a href="#services" class="btn btn-outline-light">Explore services</a>
+
+          <div class="hero-actions-wrap">
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary btn-lg">
+                View My Work <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline btn-lg">
+                Get In Touch <i class="bi bi-chat-dots" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="hero-social" aria-label="Social links">
+              <a href="https://github.com/chetanreddysherikar-ai" target="_blank" rel="noopener noreferrer"
+                 class="hero-social-link" aria-label="GitHub" title="GitHub">
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/chetan-reddy-16752640b/" target="_blank" rel="noopener noreferrer"
+                 class="hero-social-link" aria-label="LinkedIn" title="LinkedIn">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:chatanreddysherikar@gmail.com"
+                 class="hero-social-link" aria-label="Email" title="Email">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+              </a>
+              <a href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services."
+                 target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="WhatsApp" title="WhatsApp">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Key highlights">
+            <div class="hero-metric">
+              <dt>Projects delivered</dt>
+              <dd>20<span class="hero-metric-accent">+</span></dd>
+            </div>
+            <div class="hero-metric">
+              <dt>Happy clients</dt>
+              <dd>15<span class="hero-metric-accent">+</span></dd>
+            </div>
+            <div class="hero-metric">
+              <dt>On-time delivery</dt>
+              <dd>100<span class="hero-metric-unit">%</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right column: Snapshot Bento -->
+        <div class="hero-visual">
+          <div class="hero-bento" aria-label="Services snapshot">
+            <div class="hero-bento-head">
+              <div class="hero-bento-person">
+                <span class="hero-bento-avatar" aria-hidden="true">CR</span>
+                <div>
+                  <strong class="hero-bento-name">Chetan Reddy Sherikar</strong>
+                  <span class="hero-bento-loc">
+                    <i class="bi bi-geo-alt" aria-hidden="true"></i> India
+                  </span>
+                </div>
+              </div>
+              <span class="hero-bento-status">
+                <span class="hero-dot" aria-hidden="true"></span> Open for work
+              </span>
+            </div>
+
+            <div class="hero-bento-grid">
+              <a href="#services" class="hero-bento-tile is-featured">
+                <div class="hero-bento-tile-top">
+                  <span class="hero-bento-icon" aria-hidden="true"><i class="bi bi-window-stack"></i></span>
+                  <span class="hero-bento-tag">Flagship</span>
+                </div>
+                <h2 class="hero-bento-title">Dynamic &amp; Fullstack Websites</h2>
+                <p class="hero-bento-desc">Interactive business sites with forms, databases and content that updates.</p>
+                <span class="hero-bento-meta">PHP &middot; Node.js &middot; MySQL</span>
+              </a>
+
+              <a href="#services" class="hero-bento-tile">
+                <div class="hero-bento-tile-top">
+                  <span class="hero-bento-icon is-info" aria-hidden="true"><i class="bi bi-cpu"></i></span>
+                  <span class="hero-bento-tag">Python</span>
+                </div>
+                <h2 class="hero-bento-title">AI / ML Projects</h2>
+                <p class="hero-bento-desc">Predictions, automation and data-driven tools built to real business needs.</p>
+                <span class="hero-bento-meta">Python &middot; Scikit-learn</span>
+              </a>
+
+              <a href="#services" class="hero-bento-tile">
+                <div class="hero-bento-tile-top">
+                  <span class="hero-bento-icon is-success" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+                  <span class="hero-bento-tag">Production</span>
+                </div>
+                <h2 class="hero-bento-title">Static &amp; Portfolio Sites</h2>
+                <p class="hero-bento-desc">Fast, secure company sites and personal brands that get you hired.</p>
+                <span class="hero-bento-meta">Bootstrap &middot; Responsive &middot; SEO</span>
+              </a>
+
+              <a href="#work" class="hero-bento-tile is-metric">
+                <div class="hero-bento-metric-val">100<span>%</span></div>
+                <div class="hero-bento-metric-label">On-time delivery across 20+ shipped projects</div>
+              </a>
+            </div>
+
+            <div class="hero-bento-foot">
+              <span class="hero-bento-note">End-to-end delivery: design &rarr; launch</span>
+              <a href="#contact" class="hero-bento-cta">
+                <span>Discuss a Project</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Stack Strip -->
+          <div class="hero-stack-bar" aria-label="Core technologies">
+            <span class="hero-stack-label">Core Stack</span>
+            <div class="hero-stack-pills">
+              <span class="hero-stack-pill">HTML / CSS</span>
+              <span class="hero-stack-pill">Bootstrap</span>
+              <span class="hero-stack-pill">JavaScript</span>
+              <span class="hero-stack-pill">PHP</span>
+              <span class="hero-stack-pill">Node.js</span>
+              <span class="hero-stack-pill">Python</span>
+              <span class="hero-stack-pill">Django</span>
+              <span class="hero-stack-pill">MySQL</span>
+            </div>
           </div>
         </div>
+
       </div>
     </div>
-  </header>
+
+    <a href="#about" class="hero-scroll-cue" aria-label="Scroll to About section">
+      <span>Scroll</span>
+      <i class="bi bi-arrow-down" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- Marquee band -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Web Development</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Fullstack Development</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> AI / ML</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Bootstrap</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> JavaScript</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> PHP</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Node.js</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Python</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Django</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> MySQL</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> REST APIs</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Responsive Design</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> SEO</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Portfolios</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Workflow Automation</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Web Development</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Fullstack Development</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> AI / ML</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Bootstrap</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> JavaScript</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> PHP</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Node.js</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Python</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Django</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> MySQL</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> REST APIs</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Responsive Design</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> SEO</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Portfolios</span>
+      <span class="marquee-item"><i class="bi bi-asterisk"></i> Workflow Automation</span>
+    </div>
+  </div>
 
   <main id="main">
 
-  <section class="section" id="about">
+  <!-- ===== About ===== -->
+  <section class="section about" id="about">
     <div class="container">
 
-      <div class="row g-5 align-items-center">
-        <div class="col-lg-7">
-          <p class="section-label reveal">About me</p>
-          <h2 class="section-title reveal reveal-delay-1">A developer who builds for your business, not just for code</h2>
-          <p class="section-text reveal reveal-delay-2">
+      <div class="section-head split-head">
+        <div class="split-head-main">
+          <span class="eyebrow" data-reveal>About Me</span>
+          <h2 class="section-title" data-reveal data-reveal-delay="60">
+            A developer who builds for your business, not just for code.
+          </h2>
+        </div>
+        <div class="split-head-aside" data-reveal data-reveal-delay="120">
+          <p class="section-lead">
             I started with HTML, CSS and JavaScript and grew into fullstack
             development and AI/ML. I have worked with companies, startups and
             individuals to build websites and intelligent systems that keep
             producing results long after the project ships.
           </p>
-          <p class="section-text reveal reveal-delay-3">
+          <div class="about-badges" aria-label="Core focus areas">
+            <span class="about-badge"><i class="bi bi-window-stack" aria-hidden="true"></i> Web Development</span>
+            <span class="about-badge"><i class="bi bi-layers" aria-hidden="true"></i> Fullstack</span>
+            <span class="about-badge"><i class="bi bi-cpu" aria-hidden="true"></i> AI / ML</span>
+            <span class="about-badge"><i class="bi bi-bootstrap" aria-hidden="true"></i> Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-bento">
+        <article class="about-story-card" data-reveal>
+          <div class="about-story-head">
+            <span class="about-story-kicker">Background &amp; Approach</span>
+            <span class="about-story-index" aria-hidden="true">01</span>
+          </div>
+
+          <p class="about-text">
             Alongside client work I keep learning new technologies &mdash; so
             every project comes with a clear explanation of what was built and
-            why it matters.
+            why it matters. From a simple landing page to a full application with
+            auth, dashboards and databases, I own the whole path from idea to launch.
           </p>
-          <div class="about-badges reveal reveal-delay-4">
-            <span>Web Development</span>
-            <span>Fullstack</span>
-            <span>AI / ML</span>
-            <span>Bootstrap</span>
-          </div>
-        </div>
-        <div class="col-lg-5">
-          <blockquote class="about-quote reveal">
-            Good software should be fast, explainable and owned by the business
-            &mdash; not locked inside a black box.
+
+          <blockquote class="about-focus-callout">
+            <span class="about-focus-label">Current Focus</span>
+            <p>Good software should be fast, explainable and owned by the business &mdash; not locked inside a black box.</p>
           </blockquote>
-          <div class="row g-4 mt-1">
-            <div class="col-sm-6">
-              <div class="info-card reveal reveal-delay-1">
-                <h3>My mission</h3>
-                <p>Help businesses grow with honest, high-quality websites and AI-powered solutions &mdash; delivered on time.</p>
-              </div>
+
+          <div class="about-skills" aria-label="Skills and expertise">
+            <span class="about-focus-label">Skills &amp; Expertise</span>
+            <div class="skill">
+              <div class="skill-head"><span>Web Development</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--p:95%"></div></div>
             </div>
-            <div class="col-sm-6">
-              <div class="info-card reveal reveal-delay-2">
-                <h3>My vision</h3>
-                <p>A future where every small business has access to the same modern web and AI technology as large brands.</p>
-              </div>
+            <div class="skill">
+              <div class="skill-head"><span>JavaScript / Bootstrap</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--p:90%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Fullstack (Node / PHP)</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--p:85%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>AI / ML (Python)</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--p:85%"></div></div>
             </div>
           </div>
-        </div>
+
+          <div class="about-story-actions">
+            <a href="#work" class="btn btn-primary btn-sm">
+              <span>Explore My Work</span>
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline btn-sm">
+              <span>Start a Conversation</span>
+            </a>
+          </div>
+        </article>
+
+        <aside class="facts-card" data-reveal data-reveal-delay="80" aria-label="Quick Facts">
+          <div class="facts-header">
+            <h3 class="facts-title">
+              <span class="facts-title-icon" aria-hidden="true"><i class="bi bi-person-lines-fill"></i></span>
+              Quick Facts
+            </h3>
+            <span class="facts-status-pill">Open for work</span>
+          </div>
+          <ul class="facts-list">
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-person-badge"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Role</span>
+                <span class="fact-value">Freelance Web Developer | Full-Stack | AI / ML</span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Location</span>
+                <span class="fact-value">India</span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Email</span>
+                <span class="fact-value"><a href="mailto:chatanreddysherikar@gmail.com">chatanreddysherikar@gmail.com</a></span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Phone</span>
+                <span class="fact-value"><a href="tel:7975474588">+91 7975474588</a></span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Availability</span>
+                <span class="fact-value fact-available">Open for freelance work</span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></span>
+              <span class="fact-body">
+                <span class="fact-label">Education</span>
+                <span class="fact-value">BCA &mdash; Gulbarga University</span>
+              </span>
+            </li>
+          </ul>
+        </aside>
       </div>
 
-      <div class="row g-5 mt-1">
-        <div class="col-lg-6">
-          <p class="section-label reveal">Skills &amp; expertise</p>
-          <h2 class="section-title reveal reveal-delay-1">Modern web, fullstack &amp; AI</h2>
-          <div class="skill reveal reveal-delay-2">
-            <div class="skill-head"><span>Web Development</span><span>95%</span></div>
-            <div class="skill-bar"><div class="skill-fill" style="--p:95%"></div></div>
+      <div class="about-pillars">
+        <article class="mv-card" data-reveal>
+          <div class="mv-card-top">
+            <div class="mv-icon" aria-hidden="true"><i class="bi bi-bullseye"></i></div>
+            <span class="mv-num" aria-hidden="true">01</span>
           </div>
-          <div class="skill reveal reveal-delay-3">
-            <div class="skill-head"><span>JavaScript / Bootstrap</span><span>90%</span></div>
-            <div class="skill-bar"><div class="skill-fill" style="--p:90%"></div></div>
+          <h3 class="mv-title">My Mission</h3>
+          <p class="mv-text">Help businesses grow with honest, high-quality websites and AI-powered solutions &mdash; delivered on time.</p>
+        </article>
+
+        <article class="mv-card" data-reveal data-reveal-delay="70">
+          <div class="mv-card-top">
+            <div class="mv-icon mv-icon-alt" aria-hidden="true"><i class="bi bi-eye"></i></div>
+            <span class="mv-num" aria-hidden="true">02</span>
           </div>
-          <div class="skill reveal reveal-delay-4">
-            <div class="skill-head"><span>Fullstack (Node / PHP)</span><span>85%</span></div>
-            <div class="skill-bar"><div class="skill-fill" style="--p:85%"></div></div>
+          <h3 class="mv-title">My Vision</h3>
+          <p class="mv-text">A future where every small business has access to the same modern web and AI technology as large brands.</p>
+        </article>
+
+        <article class="mv-card" data-reveal data-reveal-delay="140">
+          <div class="mv-card-top">
+            <div class="mv-icon mv-icon-goal" aria-hidden="true"><i class="bi bi-rocket-takeoff"></i></div>
+            <span class="mv-num" aria-hidden="true">03</span>
           </div>
-          <div class="skill reveal reveal-delay-5">
-            <div class="skill-head"><span>AI / ML (Python)</span><span>85%</span></div>
-            <div class="skill-bar"><div class="skill-fill" style="--p:85%"></div></div>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <p class="section-label reveal">What I do</p>
-          <h2 class="section-title reveal reveal-delay-1">Three ways I help you grow</h2>
-          <div class="row g-4">
-            <div class="col-md-4">
-              <div class="info-card reveal reveal-delay-2">
-                <h3>Websites</h3>
-                <p>Dynamic, static and fullstack websites &mdash; fast, responsive and ready to convert.</p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="info-card reveal reveal-delay-3">
-                <h3>AI / ML</h3>
-                <p>Predictions, automation and data-driven tools built to real business needs.</p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="info-card reveal reveal-delay-4">
-                <h3>Portfolios</h3>
-                <p>Personal brands that stand out &mdash; clean design and a site that gets you hired.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+          <h3 class="mv-title">Career Focus</h3>
+          <p class="mv-text">To build intelligent, scalable digital products that combine clean fullstack engineering with AI &mdash; and solve real-world business challenges.</p>
+        </article>
       </div>
 
     </div>
   </section>
 
-  <section class="section section-alt" id="education">
+  <!-- ===== Services ===== -->
+  <section class="section services" id="services">
     <div class="container">
-      <p class="section-label reveal">Education &amp; Experience</p>
-      <h2 class="section-title reveal reveal-delay-1">My journey so far</h2>
 
-      <div class="timeline">
-        <div class="timeline-item reveal reveal-delay-1">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-badge">Internship</span>
-            <h3>Intern &mdash; Digisnare Technologies LLP</h3>
-            <p class="timeline-meta">Professional Experience</p>
-            <p>Completed internship at Digisnare Technologies LLP, gaining hands-on experience in real-world projects, teamwork and professional development practices.</p>
-          </div>
+      <div class="section-head split-head">
+        <div class="split-head-main">
+          <span class="eyebrow" data-reveal>Services</span>
+          <h2 class="section-title" data-reveal data-reveal-delay="60">
+            What I can build for you
+          </h2>
         </div>
-        <div class="timeline-item reveal reveal-delay-2">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-badge">Education</span>
-            <h3>BCA &mdash; Bachelor of Computer Applications</h3>
-            <p class="timeline-meta">Gulbarga University</p>
-            <p>Completed Bachelor of Computer Applications, building strong foundations in programming, web development, databases and software engineering.</p>
-          </div>
+        <div class="split-head-aside" data-reveal data-reveal-delay="120">
+          <p class="section-lead">
+            End-to-end delivery &mdash; design, development, launch and a clear
+            handover. A complete range of skills from planning to deployment.
+          </p>
+          <ul class="wid-meta" aria-label="Service summary">
+            <li class="wid-meta-item">
+              <strong>6</strong>
+              <span>Services</span>
+            </li>
+            <li class="wid-meta-item">
+              <strong>20+</strong>
+              <span>Projects shipped</span>
+            </li>
+            <li class="wid-meta-item">
+              <strong>1</strong>
+              <span>Owner, end to end</span>
+            </li>
+          </ul>
         </div>
       </div>
+
+      <div class="wid-grid">
+        <article class="wid-card wid-card--lg" data-reveal data-reveal-delay="0">
+          <span class="wid-ordinal" aria-hidden="true">01</span>
+          <div class="wid-icon"><i class="bi bi-window-stack" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <span class="wid-badge">Core service</span>
+            <h3 class="wid-title">Dynamic Website</h3>
+            <p class="wid-desc">Interactive sites with forms, databases and content that updates &mdash; built for growth.</p>
+            <ul class="wid-tags">
+              <li class="wid-tag">PHP</li>
+              <li class="wid-tag">MySQL</li>
+              <li class="wid-tag">Admin panel</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="wid-card wid-card--wide" data-reveal data-reveal-delay="60">
+          <span class="wid-ordinal" aria-hidden="true">02</span>
+          <div class="wid-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <span class="wid-badge">Core service</span>
+            <h3 class="wid-title">Fullstack Website</h3>
+            <p class="wid-desc">Complete web applications &mdash; frontend, backend, auth and deployment handled.</p>
+            <ul class="wid-tags">
+              <li class="wid-tag">Node.js</li>
+              <li class="wid-tag">PHP</li>
+              <li class="wid-tag">REST APIs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="wid-card" data-reveal data-reveal-delay="120">
+          <span class="wid-ordinal" aria-hidden="true">03</span>
+          <div class="wid-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <h3 class="wid-title">Static Website</h3>
+            <p class="wid-desc">Fast, secure and affordable company sites &mdash; ideal for landing pages and brochures.</p>
+          </div>
+        </article>
+
+        <article class="wid-card" data-reveal data-reveal-delay="180">
+          <span class="wid-ordinal" aria-hidden="true">04</span>
+          <div class="wid-icon"><i class="bi bi-person-badge" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <h3 class="wid-title">Professional Portfolio</h3>
+            <p class="wid-desc">A personal brand that stands out &mdash; clean design and a site that gets you hired.</p>
+          </div>
+        </article>
+
+        <article class="wid-card wid-card--wide" data-reveal data-reveal-delay="0">
+          <span class="wid-ordinal" aria-hidden="true">05</span>
+          <div class="wid-icon"><i class="bi bi-cpu" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <h3 class="wid-title">AI / ML Projects</h3>
+            <p class="wid-desc">Predictions, automation and data-driven features integrated into your product.</p>
+          </div>
+        </article>
+
+        <article class="wid-card wid-card--wide" data-reveal data-reveal-delay="60">
+          <span class="wid-ordinal" aria-hidden="true">06</span>
+          <div class="wid-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
+          <div class="wid-body">
+            <h3 class="wid-title">Maintenance &amp; Support</h3>
+            <p class="wid-desc">Updates, fixes and improvements after launch &mdash; so nothing breaks when it matters.</p>
+          </div>
+        </article>
+      </div>
+
     </div>
   </section>
 
-  <section class="section section-alt" id="services">
+  <!-- ===== Work ===== -->
+  <section class="section work" id="work">
     <div class="container">
-      <p class="section-label reveal">Services</p>
-      <h2 class="section-title reveal reveal-delay-1">What I can build for you</h2>
-      <p class="section-text mb-5 reveal reveal-delay-2">End-to-end delivery &mdash; design, development, launch and a clear handover.</p>
 
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-1">
-            <span class="service-num">01</span>
-            <h3>Dynamic Website</h3>
-            <p>Interactive sites with forms, databases and content that updates &mdash; built for growth.</p>
-          </div>
+      <div class="section-head split-head">
+        <div class="split-head-main">
+          <span class="eyebrow" data-reveal>Selected Work</span>
+          <h2 class="section-title" data-reveal data-reveal-delay="60">
+            Projects I deliver most
+          </h2>
         </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-2">
-            <span class="service-num">02</span>
-            <h3>Fullstack Website</h3>
-            <p>Complete web applications &mdash; frontend, backend, auth and deployment handled.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-3">
-            <span class="service-num">03</span>
-            <h3>Static Website</h3>
-            <p>Fast, secure and affordable company sites &mdash; ideal for landing pages and brochures.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-1">
-            <span class="service-num">04</span>
-            <h3>Professional Portfolio</h3>
-            <p>A personal brand that stands out &mdash; clean design and a site that gets you hired.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-2">
-            <span class="service-num">05</span>
-            <h3>AI / ML Projects</h3>
-            <p>Predictions, automation and data-driven features integrated into your product.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="service-card reveal reveal-delay-3">
-            <span class="service-num">06</span>
-            <h3>Maintenance &amp; Support</h3>
-            <p>Updates, fixes and improvements after launch &mdash; so nothing breaks when it matters.</p>
-          </div>
+        <div class="split-head-aside" data-reveal data-reveal-delay="120">
+          <p class="section-lead">
+            A snapshot of the work behind 20+ delivered projects &mdash; from
+            multi-page business sites to dashboards and prediction tools.
+          </p>
+          <ul class="wid-meta" aria-label="Work summary">
+            <li class="wid-meta-item">
+              <strong>20+</strong>
+              <span>Projects delivered</span>
+            </li>
+            <li class="wid-meta-item">
+              <strong>15+</strong>
+              <span>Happy clients</span>
+            </li>
+            <li class="wid-meta-item">
+              <strong>100%</strong>
+              <span>On-time delivery</span>
+            </li>
+          </ul>
         </div>
       </div>
+
+      <div class="work-grid">
+        <article class="work-card" data-reveal data-reveal-delay="0">
+          <span class="work-tag">Static</span>
+          <h3 class="work-title">Company Websites</h3>
+          <p class="work-desc">Multi-page business sites with contact forms, maps and SEO-ready structure.</p>
+          <ul class="work-stack">
+            <li>HTML / CSS</li>
+            <li>Bootstrap</li>
+            <li>Responsive</li>
+          </ul>
+        </article>
+
+        <article class="work-card" data-reveal data-reveal-delay="60">
+          <span class="work-tag">Fullstack</span>
+          <h3 class="work-title">Web Applications</h3>
+          <p class="work-desc">Dashboards, booking systems and admin panels with real user accounts.</p>
+          <ul class="work-stack">
+            <li>Node / PHP</li>
+            <li>Database</li>
+            <li>REST APIs</li>
+          </ul>
+        </article>
+
+        <article class="work-card" data-reveal data-reveal-delay="120">
+          <span class="work-tag">AI / ML</span>
+          <h3 class="work-title">Prediction Tools</h3>
+          <p class="work-desc">Models that turn your data into decisions &mdash; classification, forecasting and more.</p>
+          <ul class="work-stack">
+            <li>Python</li>
+            <li>Scikit-learn</li>
+            <li>Data pipelines</li>
+          </ul>
+        </article>
+
+        <article class="work-card" data-reveal data-reveal-delay="0">
+          <span class="work-tag">E-commerce</span>
+          <h3 class="work-title">Online Stores</h3>
+          <p class="work-desc">Product catalogues, carts and checkout flows that convert visitors into buyers.</p>
+          <ul class="work-stack">
+            <li>Catalogue</li>
+            <li>Payments</li>
+            <li>Orders</li>
+          </ul>
+        </article>
+
+        <article class="work-card" data-reveal data-reveal-delay="60">
+          <span class="work-tag">Portfolio</span>
+          <h3 class="work-title">Personal Brands</h3>
+          <p class="work-desc">Portfolio sites for freelancers and creatives &mdash; designed to get you hired.</p>
+          <ul class="work-stack">
+            <li>Design</li>
+            <li>Content</li>
+            <li>Launch</li>
+          </ul>
+        </article>
+
+        <article class="work-card" data-reveal data-reveal-delay="120">
+          <span class="work-tag">Automation</span>
+          <h3 class="work-title">AI Integrations</h3>
+          <p class="work-desc">Chatbots, document processing and workflow automation inside existing tools.</p>
+          <ul class="work-stack">
+            <li>LLM APIs</li>
+            <li>Automation</li>
+            <li>Integration</li>
+          </ul>
+        </article>
+      </div>
+
     </div>
   </section>
 
-  <section class="section" id="work">
+  <!-- ===== Process ===== -->
+  <section class="section section-alt process" id="process">
     <div class="container">
-      <p class="section-label reveal">Selected work</p>
-      <h2 class="section-title reveal reveal-delay-1">Projects I deliver most</h2>
-      <p class="section-text mb-5 reveal reveal-delay-2">A snapshot of the work behind 20+ delivered projects.</p>
+      <div class="process-grid">
 
-      <div class="row g-4">
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-1">
-            <span class="work-tag">Static</span>
-            <h3>Company Websites</h3>
-            <p>Multi-page business sites with contact forms, maps and SEO-ready structure.</p>
-            <ul class="work-stack">
-              <li>HTML / CSS</li>
-              <li>Bootstrap</li>
-              <li>Responsive</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-2">
-            <span class="work-tag">Fullstack</span>
-            <h3>Web Applications</h3>
-            <p>Dashboards, booking systems and admin panels with real user accounts.</p>
-            <ul class="work-stack">
-              <li>Node / PHP</li>
-              <li>Database</li>
-              <li>REST APIs</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-3">
-            <span class="work-tag">AI / ML</span>
-            <h3>Prediction Tools</h3>
-            <p>Models that turn your data into decisions &mdash; classification, forecasting and more.</p>
-            <ul class="work-stack">
-              <li>Python</li>
-              <li>Scikit-learn</li>
-              <li>Data pipelines</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-1">
-            <span class="work-tag">E-commerce</span>
-            <h3>Online Stores</h3>
-            <p>Product catalogues, carts and checkout flows that convert visitors into buyers.</p>
-            <ul class="work-stack">
-              <li>Catalogue</li>
-              <li>Payments</li>
-              <li>Orders</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-2">
-            <span class="work-tag">Portfolio</span>
-            <h3>Personal Brands</h3>
-            <p>Portfolio sites for freelancers and creatives &mdash; designed to get you hired.</p>
-            <ul class="work-stack">
-              <li>Design</li>
-              <li>Content</li>
-              <li>Launch</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6 col-xl-4">
-          <div class="work-card reveal reveal-delay-3">
-            <span class="work-tag">Automation</span>
-            <h3>AI Integrations</h3>
-            <p>Chatbots, document processing and workflow automation inside existing tools.</p>
-            <ul class="work-stack">
-              <li>LLM APIs</li>
-              <li>Automation</li>
-              <li>Integration</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-alt" id="process">
-    <div class="container">
-      <div class="row g-5">
-        <div class="col-lg-6">
-          <p class="section-label reveal">How I work</p>
-          <h2 class="section-title reveal reveal-delay-1">Simple, transparent, direct</h2>
-          <ul class="how-list reveal reveal-delay-2">
+        <div class="process-col" data-reveal>
+          <span class="eyebrow">How I Work</span>
+          <h2 class="section-title">Simple, transparent, direct</h2>
+          <ul class="how-list">
             <li><strong>Plan first</strong> &mdash; scope, timeline and goals agreed before code</li>
             <li><strong>Regular updates</strong> &mdash; you see progress while it is in progress</li>
             <li><strong>Full ownership</strong> &mdash; you keep access to every account and repository</li>
             <li><strong>Direct contact</strong> &mdash; talk to me, not an account-manager queue</li>
           </ul>
         </div>
-        <div class="col-lg-6">
-          <p class="section-label reveal">Engagement</p>
-          <h2 class="section-title reveal reveal-delay-1">Ways to work together</h2>
-          <div class="row g-4">
-            <div class="col-sm-6">
-              <div class="info-card reveal reveal-delay-2">
-                <h3>One-off project</h3>
-                <p>Fixed scope, fixed timeline, fixed price &mdash; from landing page to full application.</p>
-              </div>
+
+        <div class="process-col" data-reveal data-reveal-delay="80">
+          <span class="eyebrow">Engagement</span>
+          <h2 class="section-title">Ways to work together</h2>
+          <div class="engagement-grid">
+            <div class="info-card">
+              <span class="info-icon" aria-hidden="true"><i class="bi bi-clipboard-check"></i></span>
+              <h3>One-off project</h3>
+              <p>Fixed scope, fixed timeline, fixed price &mdash; from landing page to full application.</p>
             </div>
-            <div class="col-sm-6">
-              <div class="info-card reveal reveal-delay-3">
-                <h3>Monthly support</h3>
-                <p>Ongoing improvements, fixes and new features for your live product.</p>
-              </div>
+            <div class="info-card">
+              <span class="info-icon" aria-hidden="true"><i class="bi bi-arrow-repeat"></i></span>
+              <h3>Monthly support</h3>
+              <p>Ongoing improvements, fixes and new features for your live product.</p>
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- ===== Contact ===== -->
   <section class="cta-banner" id="contact">
     <div class="container">
-      <p class="section-label reveal" style="justify-content:center">Contact</p>
-      <h2 class="reveal reveal-delay-1">Let&rsquo;s build your project together</h2>
-      <p class="reveal reveal-delay-2">Get an honest view of what will move your business forward.</p>
-      <div class="cta-actions reveal reveal-delay-3">
-        <a href="mailto:chatanreddysherikar@gmail.com" class="btn btn-accent">chatanreddysherikar@gmail.com</a>
-        <a href="tel:7975474588" class="btn btn-outline-light">7975474588</a>
-      </div>
+      <div class="cta-inner">
+        <span class="eyebrow" data-reveal style="justify-content:center">Contact</span>
+        <h2 data-reveal data-reveal-delay="60">Let&rsquo;s build your project together</h2>
+        <p class="section-lead" data-reveal data-reveal-delay="120" style="margin-inline:auto">
+          Get an honest view of what will move your business forward.
+        </p>
 
-      <div class="whatsapp-cta reveal reveal-delay-4">
-        <p>If interested, send me a WhatsApp message to <a href="https://wa.me/917975474588">+91 7975474588</a></p>
-        <a class="btn btn-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener">Send WhatsApp message</a>
+        <div class="cta-actions" data-reveal data-reveal-delay="180">
+          <a href="mailto:chatanreddysherikar@gmail.com" class="btn btn-primary btn-lg">
+            <i class="bi bi-envelope" aria-hidden="true"></i> chatanreddysherikar@gmail.com
+          </a>
+          <a href="tel:7975474588" class="btn btn-outline btn-lg">
+            <i class="bi bi-telephone" aria-hidden="true"></i> 7975474588
+          </a>
+        </div>
+
+        <div class="whatsapp-cta" data-reveal data-reveal-delay="240">
+          <p>If interested, send me a WhatsApp message to <a href="https://wa.me/917975474588">+91 7975474588</a></p>
+          <a class="btn btn-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i> Send WhatsApp message
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   </main>
 
+  <!-- ===== Footer ===== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-md-4">
-          <a class="footer-brand" href="#home">Chetan Reddy Sherikar</a>
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#home">
+            <span class="brand-mark" aria-hidden="true">CR</span>
+            Chetan Reddy Sherikar
+          </a>
           <p class="footer-note">Freelance web developer building fast websites, fullstack apps and AI tools.</p>
-        </div>
-        <div class="col-md-4">
-          <h4 class="footer-heading">Services</h4>
-          <ul class="footer-list">
-            <li>Dynamic Website</li>
-            <li>Fullstack Website</li>
-            <li>Static Website</li>
-            <li>Professional Portfolio</li>
-            <li>AI / ML Projects</li>
-          </ul>
-        </div>
-        <div class="col-md-4">
-          <h4 class="footer-heading">Contact</h4>
-          <p class="footer-phone"><a href="tel:7975474588">7975474588</a></p>
-          <a class="footer-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener">WhatsApp: +91 7975474588</a>
-          <br>
-          <a class="footer-mail" href="mailto:chatanreddysherikar@gmail.com">chatanreddysherikar@gmail.com</a>
           <div class="social-links">
-            <a href="https://github.com/chetanreddysherikar-ai" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/chetan-reddy-16752640b/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/chetanreddysherikar-ai" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="bi bi-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/chetan-reddy-16752640b/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:chatanreddysherikar@gmail.com" aria-label="Email">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/917975474588" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            </a>
           </div>
         </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-list">
+            <li><a href="#services">Dynamic Website</a></li>
+            <li><a href="#services">Fullstack Website</a></li>
+            <li><a href="#services">Static Website</a></li>
+            <li><a href="#services">Professional Portfolio</a></li>
+            <li><a href="#services">AI / ML Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#process">How I Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <p class="footer-phone"><a href="tel:7975474588"><i class="bi bi-phone" aria-hidden="true"></i> 7975474588</a></p>
+          <a class="footer-mail" href="mailto:chatanreddysherikar@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> chatanreddysherikar@gmail.com</a>
+          <a class="footer-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp: +91 7975474588
+          </a>
+        </div>
       </div>
+
       <p class="copyright">&copy; 2026 Chetan Reddy Sherikar. All rights reserved.</p>
     </div>
   </footer>
 
+  <!-- Floating actions -->
   <div class="float-actions">
-    <a class="float-btn float-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <a class="float-btn float-whatsapp" href="https://wa.me/917975474588?text=Hi%20Chetan%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
     </a>
-    <a class="float-btn float-call" href="tel:+917975474588" aria-label="Call now">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <a class="float-btn float-call" href="tel:+917975474588" aria-label="Call now" title="Call now">
+      <i class="bi bi-telephone-fill" aria-hidden="true"></i>
     </a>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function () {
+      /* Theme toggle */
       var btn = document.getElementById("themeToggle");
-      if (!btn) return;
-      btn.addEventListener("click", function () {
-        var el = document.documentElement;
-        var current = el.getAttribute("data-theme");
-        if (!current) {
-          current = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-        }
-        var next = current === "light" ? "dark" : "light";
-        el.setAttribute("data-theme", next);
-        try { localStorage.setItem("portfolio-theme", next); } catch (e) {}
-      });
-    })();
-  </script>
-  <script>
-    (function () {
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.documentElement;
+          var current = el.getAttribute("data-theme");
+          if (!current) {
+            current = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          }
+          var next = current === "light" ? "dark" : "light";
+          el.setAttribute("data-theme", next);
+          try { localStorage.setItem("portfolio-theme", next); } catch (e) {}
+        });
+      }
+
+      /* Header scrolled state */
       var header = document.querySelector(".site-header");
       if (header) {
         window.addEventListener("scroll", function () {
@@ -525,21 +874,30 @@
         }, { passive: true });
       }
 
-      var reveals = document.querySelectorAll(".reveal");
-      var skillFills = document.querySelectorAll(".skill-fill");
+      /* Scroll reveal */
+      var reveals = document.querySelectorAll("[data-reveal]");
+      reveals.forEach(function (el) {
+        var d = el.getAttribute("data-reveal-delay");
+        if (d) el.style.setProperty("--reveal-delay", d + "ms");
+      });
 
       if ("IntersectionObserver" in window) {
         var observer = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
+              entry.target.classList.add("in-view");
               observer.unobserve(entry.target);
             }
           });
         }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-
         reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add("in-view"); });
+      }
 
+      /* Skill bars */
+      var fills = document.querySelectorAll(".skill-fill");
+      if ("IntersectionObserver" in window) {
         var skillObserver = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
@@ -548,12 +906,35 @@
             }
           });
         }, { threshold: 0.4 });
-
-        skillFills.forEach(function (el) { skillObserver.observe(el); });
+        fills.forEach(function (el) { skillObserver.observe(el); });
       } else {
-        reveals.forEach(function (el) { el.classList.add("visible"); });
-        skillFills.forEach(function (el) { el.classList.add("animated"); });
+        fills.forEach(function (el) { el.classList.add("animated"); });
       }
+
+      /* Scroll spy */
+      var sections = document.querySelectorAll("main section[id], section.hero[id]");
+      var navLinks = document.querySelectorAll(".site-header .nav-link");
+      if ("IntersectionObserver" in window && sections.length) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              navLinks.forEach(function (l) {
+                l.classList.toggle("active", l.getAttribute("href") === "#" + entry.target.id);
+              });
+            }
+          });
+        }, { rootMargin: "-45% 0px -50% 0px" });
+        sections.forEach(function (s) { spy.observe(s); });
+      }
+
+      /* Close mobile nav on link click */
+      document.querySelectorAll("#mainNav .nav-link").forEach(function (link) {
+        link.addEventListener("click", function () {
+          var collapseEl = document.getElementById("mainNav");
+          var instance = bootstrap.Collapse.getInstance(collapseEl);
+          if (instance && collapseEl.classList.contains("show")) instance.hide();
+        });
+      });
     })();
   </script>
 </body>
